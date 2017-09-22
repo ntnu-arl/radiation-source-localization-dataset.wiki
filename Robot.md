@@ -13,5 +13,5 @@ The proposed framework was tested on-board using a custom built hexa-copter
 ![](https://github.com/unr-arl/vsep-datasets/blob/master/mini_hexa_labelled.jpg)
 
 
-**CsI Scintillator and Custom-Designed Counting & Spectroscopy Circuit**
+**CsI Scintillator and Custom Counting & Spectroscopy Circuit**
 ![](https://github.com/unr-arl/radiation-source-localization-dataset/blob/master/scintillator.png)
