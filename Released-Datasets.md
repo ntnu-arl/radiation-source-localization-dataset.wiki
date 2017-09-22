@@ -1,5 +1,5 @@
 This page provides datasets collected on-board a Micro Aerial Vehicle(MAV) during the experiments performed and published in: 
-_"Radiation Source Localization in GPS–denied Environments using Aerial Robots"_
+_"Radiation Source Localization in GPS–denied Environments using Aerial Robots"_.
 
 ***Datasets***
 1. Autonomous Source Search:
