@@ -9,7 +9,7 @@ _"Radiation Source Localization in GPS–denied Environments using Aerial Robots
 * In this experiment the robot follows a predetermined trajectory, flying in a grid pattern around the source. The radiation source is shielded on two sides by a cinder block wall which attenuates readings by about 50%.  
 * [Download the dataset by following this link](https://www.cse.unr.edu/~kalexis/datasets/icra2018-nuclearized-robotics/souce_localization_with_concrete_blocks.bag)
 
-These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for each of the planning steps. The provided datasets were collected during the experiments of our system using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief descriptions are  provided below: 
+These datasets contain stereo images, synchronized IMU measurements, odometry, occupancy map and corresponding visualizations for the source localization algorithm. The provided datasets were collected during the experiments of our system using an on-board computer running Ubuntu 14.04 and ROS Jade. A list of rosbag published topics and their brief descriptions are  provided below: 
 
 * `/bestNucPlanningPath`: Best path determined by the planner after the source localization phase has begun.
 * `/bestPlanningPath`: Best path determined by the planner before the source localization phase has begun.
